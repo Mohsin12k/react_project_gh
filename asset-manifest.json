@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react_project_gh/static/css/main.720feefc.css",
+    "main.js": "/react_project_gh/static/js/main.09a578d6.js",
+    "index.html": "/react_project_gh/index.html",
+    "main.720feefc.css.map": "/react_project_gh/static/css/main.720feefc.css.map",
+    "main.09a578d6.js.map": "/react_project_gh/static/js/main.09a578d6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.720feefc.css",
+    "static/js/main.09a578d6.js"
+  ]
+}
